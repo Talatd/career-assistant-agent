@@ -1,0 +1,12 @@
+graph TD
+    A[Employer Message] --> B[Primary Career Agent]
+    B --> C{Confidence Check}
+    C -- Low Confidence / Sensitive --> D[Unknown Question Tool]
+    D --> E[Mobile Notification - Human Needed]
+    C -- High Confidence --> F[Critic Agent]
+    F --> G{Self-Evaluation}
+    G -- Score < 7 --> H[Auto-Revision]
+    G -- Score >= 7 --> I[Final Approval]
+    H --> I
+    I --> J[Mobile Notification - Response Sent]
+    I --> K[Terminal/Log Output]
