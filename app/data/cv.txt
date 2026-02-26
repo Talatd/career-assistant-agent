@@ -1,0 +1,26 @@
+# CV - John Doe
+
+## Contact Information
+- Name: John Doe
+- Email: john.doe@example.com
+- Phone: +1234567890
+- LinkedIn: linkedin.com/in/johndoe
+
+## Professional Summary
+Dedicated Software Engineer with 5 years of experience in full-stack development. Expertise in Python, JavaScript, and Cloud Technologies. Passionate about building AI-driven applications and scalable backend systems.
+
+## Experience
+- **Senior Software Engineer at TechCorp** (2020 - Present)
+  - Developed and maintained microservices using FastAPI and Docker.
+  - Led a team of 5 developers to deliver a high-performance analytics platform.
+- **Software Developer at CodeBase** (2018 - 2020)
+  - Built responsive frontends using React and Redux.
+  - Optimized database queries, reducing latency by 30%.
+
+## Skills
+- Languages: Python, JavaScript, SQL, C++
+- Frameworks: FastAPI, React, Node.js, LangChain
+- Tools: Docker, AWS, Git, CI/CD
+
+## Education
+- B.S. in Computer Science, University of Technology (2014 - 2018)
