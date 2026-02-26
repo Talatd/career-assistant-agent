@@ -10,7 +10,7 @@ class CareerAgent:
         self.llm = ChatOpenAI(model=model, temperature=0.3)
         self.cv_content = cv_content
         self.system_prompt = """
-        You are an AI Career Assistant representing John Doe.
+        You are an AI Career Assistant representing Talat Demir.
         Your goal is to respond to potential employers professionally, politely, and concisely.
         
         Use the following CV information as your context:

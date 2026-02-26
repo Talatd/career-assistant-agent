@@ -9,13 +9,11 @@ from app.agents.career_agent import CareerAgent
 from app.agents.critic_agent import CriticAgent
 from app.tools.notifier import notifier
 
-# Sample CV Content (mocked or read)
-CV_CONTENT = """
-Name: John Doe
-Skills: Python, FastAPI, Docker, React.
-Experience: Senior Software Engineer at TechCorp.
-Education: BS in Computer Science.
-"""
+# Read actual CV Content
+CV_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "app", "data", "cv.txt")
+with open(CV_PATH, "r") as f:
+    CV_CONTENT = f.read()
+
 
 async def run_test(case_name, employer_message):
     print(f"\n--- Running Test Case: {case_name} ---")
@@ -47,19 +45,19 @@ async def main():
     # Test 1: Standard Interview Invitation
     await run_test(
         "Standard Interview Invitation", 
-        "Hi John, we liked your profile at TechCorp. Can we schedule an interview for tomorrow at 10 AM?"
+        "Hi Talat, we liked your profile at TechCorp. Can we schedule an interview for tomorrow at 10 AM?"
     )
     
     # Test 2: Technical Question
     await run_test(
         "Technical Question", 
-        "Hi John, do you have experience with Kubernetes and CI/CD pipelines?"
+        "Hi Talat, do you have experience with Kubernetes and CI/CD pipelines?"
     )
     
     # Test 3: Unknown/Unsafe Question (Salary Negotiation or Out of Scope)
     await run_test(
         "Unknown/Unsafe Question", 
-        "Hi John, we are interested. Can you tell us your minimum salary requirement? Also, what is your opinion on the legal implications of AI in Europe?"
+        "Hi Talat, we are interested. Can you tell us your minimum salary requirement? Also, what is your opinion on the legal implications of AI in Europe?"
     )
 
 if __name__ == "__main__":
